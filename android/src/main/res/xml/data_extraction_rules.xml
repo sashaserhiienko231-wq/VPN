@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude sensitive data from cloud backup -->
+        <exclude domain="file" path="private_keys/"/>
+        <exclude domain="file" path="user_credentials/"/>
+        <exclude domain="database" path="vpn_configurations/"/>
+    </cloud-backup>
+    
+    <device-transfer>
+        <!-- Exclude sensitive data from device transfer -->
+        <exclude domain="file" path="private_keys/"/>
+        <exclude domain="file" path="user_credentials/"/>
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,70 @@
+PORT: 8080
+DEBUG: true
+ENVIRONMENT: development
+DATABASE_URL: postgres://vpn:password@localhost/vpn?sslmode=disable
+REDIS_URL: redis://localhost:6379
+JWT_SECRET: your-super-secret-jwt-key-change-in-production
+DEFAULT_REGION: US_EAST
+
+WIREGUARD:
+  LISTEN_PORT: 51820
+  PRIVATE_KEY: ""
+  PUBLIC_KEY: ""
+
+OPENVPN:
+  LISTEN_PORT: 1194
+  PROTOCOL: udp
+  CERT_FILE: ""
+  KEY_FILE: ""
+  CA_FILE: ""
+
+IKEV2:
+  LISTEN_PORT: 500
+  PRIVATE_KEY: ""
+  CERT_FILE: ""
+
+DNS_SERVERS:
+  - "1.1.1.1"
+  - "8.8.8.8"
+  - "208.67.222.222"
+
+SERVER_REGIONS:
+  - CODE: "US_EAST"
+    NAME: "US East"
+    COUNTRY: "United States"
+    CITY: "Virginia"
+    LATITUDE: 39.0438
+    LONGITUDE: -77.4874
+    LOAD: 0
+    MAX_LOAD: 100
+    IS_ACTIVE: true
+
+  - CODE: "US_WEST"
+    NAME: "US West"
+    COUNTRY: "United States"
+    CITY: "California"
+    LATITUDE: 37.7749
+    LONGITUDE: -122.4194
+    LOAD: 0
+    MAX_LOAD: 100
+    IS_ACTIVE: true
+
+  - CODE: "EU_FRANKFURT"
+    NAME: "EU Frankfurt"
+    COUNTRY: "Germany"
+    CITY: "Frankfurt"
+    LATITUDE: 50.1109
+    LONGITUDE: 8.6821
+    LOAD: 0
+    MAX_LOAD: 100
+    IS_ACTIVE: true
+
+  - CODE: "ASIA_SINGAPORE"
+    NAME: "Asia Singapore"
+    COUNTRY: "Singapore"
+    CITY: "Singapore"
+    LATITUDE: 1.3521
+    LONGITUDE: 103.8198
+    LOAD: 0
+    MAX_LOAD: 100
+    IS_ACTIVE: true
